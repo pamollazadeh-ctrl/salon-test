@@ -1,0 +1,288 @@
+{
+  "salons": [
+    {
+      "id": "1",
+      "name": "Luxe Beauty Salon",
+      "description": "Experience premium beauty services in a luxurious and relaxing environment. Our expert stylists and technicians are dedicated to making you look and feel your absolute best.",
+      "location": {
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "address": "123 Fifth Avenue",
+        "city": "New York",
+        "state": "NY",
+        "zipCode": "10001"
+      },
+      "rating": {
+        "average": 4.8,
+        "totalReviews": 342
+      },
+      "images": [
+        {
+          "id": "1",
+          "url": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800",
+          "alt": "Luxe Beauty Salon main entrance",
+          "width": 800,
+          "height": 600,
+          "isPrimary": true
+        },
+        {
+          "id": "2",
+          "url": "https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800",
+          "alt": "Salon interior with styling stations",
+          "width": 800,
+          "height": 600,
+          "isPrimary": false
+        },
+        {
+          "id": "3",
+          "url": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800",
+          "alt": "Modern salon waiting area",
+          "width": 800,
+          "height": 600,
+          "isPrimary": false
+        }
+      ],
+      "phoneNumber": "+98 912 345 6789",
+      "email": "info@luxebeauty.com",
+      "website": "https://luxebeauty.com",
+      "openingHours": [
+        {
+          "dayOfWeek": "Monday",
+          "openTime": "09:00",
+          "closeTime": "19:00",
+          "isClosed": false
+        },
+        {
+          "dayOfWeek": "Tuesday",
+          "openTime": "09:00",
+          "closeTime": "19:00",
+          "isClosed": false
+        },
+        {
+          "dayOfWeek": "Wednesday",
+          "openTime": "09:00",
+          "closeTime": "19:00",
+          "isClosed": false
+        },
+        {
+          "dayOfWeek": "Thursday",
+          "openTime": "09:00",
+          "closeTime": "20:00",
+          "isClosed": false
+        },
+        {
+          "dayOfWeek": "Friday",
+          "openTime": "09:00",
+          "closeTime": "20:00",
+          "isClosed": false
+        },
+        {
+          "dayOfWeek": "Saturday",
+          "openTime": "10:00",
+          "closeTime": "18:00",
+          "isClosed": false
+        },
+        {
+          "dayOfWeek": "Sunday",
+          "openTime": "00:00",
+          "closeTime": "00:00",
+          "isClosed": true
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "salonId": "1",
+      "name": "Classic Haircut",
+      "description": "Professional haircut with consultation and styling",
+      "duration": 45,
+      "price": 65,
+      "currency": "USD",
+      "category": "Haircut",
+      "isAvailable": true
+    },
+    {
+      "id": "2",
+      "salonId": "1",
+      "name": "Full Color Treatment",
+      "description": "Complete hair coloring with premium products",
+      "duration": 120,
+      "price": 150,
+      "currency": "USD",
+      "category": "Coloring",
+      "isAvailable": true
+    },
+    {
+      "id": "3",
+      "salonId": "1",
+      "name": "Balayage Highlights",
+      "description": "Natural-looking hand-painted highlights",
+      "duration": 180,
+      "price": 200,
+      "currency": "USD",
+      "category": "Coloring",
+      "isAvailable": true
+    },
+    {
+      "id": "4",
+      "salonId": "1",
+      "name": "Deep Conditioning Treatment",
+      "description": "Restorative treatment for damaged hair",
+      "duration": 30,
+      "price": 45,
+      "currency": "USD",
+      "category": "Treatment",
+      "isAvailable": true
+    },
+    {
+      "id": "5",
+      "salonId": "1",
+      "name": "Blowout & Style",
+      "description": "Professional blow-dry and styling",
+      "duration": 60,
+      "price": 55,
+      "currency": "USD",
+      "category": "Styling",
+      "isAvailable": true
+    },
+    {
+      "id": "6",
+      "salonId": "1",
+      "name": "Gel Manicure",
+      "description": "Long-lasting gel polish manicure",
+      "duration": 60,
+      "price": 50,
+      "currency": "USD",
+      "category": "Manicure",
+      "isAvailable": true
+    }
+  ],
+  "bookings": [
+    {
+      "salonId": "1",
+      "serviceId": "1",
+      "timeSlotId": "slot-11-2026-04-29",
+      "customerInfo": {
+        "firstName": "parisa ",
+        "lastName": "mollazadeh",
+        "email": "admin@example.com",
+        "phone": "09355942510"
+      },
+      "notes": "dssaf",
+      "status": "pending",
+      "createdAt": "2026-04-29T13:03:03.441Z",
+      "updatedAt": "2026-04-29T13:03:03.441Z",
+      "id": 1
+    },
+    {
+      "salonId": "1",
+      "serviceId": "1",
+      "timeSlotId": "slot-9-2026-04-29",
+      "customerInfo": {
+        "firstName": "parisa ",
+        "lastName": "saf",
+        "email": "admin@example.com",
+        "phone": "09355942510"
+      },
+      "notes": "df",
+      "status": "pending",
+      "createdAt": "2026-04-29T13:03:31.478Z",
+      "updatedAt": "2026-04-29T13:03:31.478Z",
+      "id": 2
+    },
+    {
+      "salonId": "1",
+      "serviceId": "1",
+      "timeSlotId": "slot-10-2026-04-29",
+      "customerInfo": {
+        "firstName": "parisa ",
+        "lastName": "mollazadeh",
+        "email": "admin@example.com",
+        "phone": "09355942510"
+      },
+      "notes": "sdfs",
+      "status": "pending",
+      "createdAt": "2026-04-29T13:05:37.600Z",
+      "updatedAt": "2026-04-29T13:05:37.600Z",
+      "id": 3
+    },
+    {
+      "salonId": "1",
+      "serviceId": "1",
+      "timeSlotId": "slot-9-2026-04-30",
+      "customerInfo": {
+        "firstName": "parisa ",
+        "lastName": "mollazadeh",
+        "email": "admin@example.com",
+        "phone": "09355942510"
+      },
+      "status": "pending",
+      "createdAt": "2026-04-29T13:12:11.523Z",
+      "updatedAt": "2026-04-29T13:12:11.523Z",
+      "id": 4
+    },
+    {
+      "salonId": "1",
+      "serviceId": "1",
+      "timeSlotId": "slot-12-2026-04-29",
+      "customerInfo": {
+        "firstName": "parisa ",
+        "lastName": "mollazadeh",
+        "email": "admin@example.com",
+        "phone": "09355942510"
+      },
+      "status": "pending",
+      "createdAt": "2026-04-29T13:32:49.144Z",
+      "updatedAt": "2026-04-29T13:32:49.144Z",
+      "id": 5
+    },
+    {
+      "salonId": "1",
+      "serviceId": "3",
+      "timeSlotId": "slot-9-2026-04-29",
+      "customerInfo": {
+        "firstName": "parisa ",
+        "lastName": "mollazadeh",
+        "email": "admin@example.com",
+        "phone": "09355942510"
+      },
+      "status": "pending",
+      "createdAt": "2026-04-29T13:40:29.830Z",
+      "updatedAt": "2026-04-29T13:40:29.830Z",
+      "id": 6
+    },
+    {
+      "salonId": "1",
+      "serviceId": "1",
+      "timeSlotId": "slot-13-2026-04-29",
+      "customerInfo": {
+        "firstName": "parisa ",
+        "lastName": "mollazadeh",
+        "email": "admin@example.com",
+        "phone": "09355942510"
+      },
+      "notes": "dfsdf",
+      "status": "pending",
+      "createdAt": "2026-04-29T13:51:17.880Z",
+      "updatedAt": "2026-04-29T13:51:17.880Z",
+      "id": 7
+    },
+    {
+      "salonId": "1",
+      "serviceId": "1",
+      "timeSlotId": "slot-17-2026-04-29",
+      "customerInfo": {
+        "firstName": "parisa ",
+        "lastName": "mollazadeh",
+        "email": "admin@example.com",
+        "phone": "09355942510"
+      },
+      "status": "pending",
+      "createdAt": "2026-04-29T14:03:52.496Z",
+      "updatedAt": "2026-04-29T14:03:52.496Z",
+      "id": 8
+    }
+  ]
+}
